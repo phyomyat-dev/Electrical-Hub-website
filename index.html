@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>လျှပ်စစ်အင်ဂျင်နီယာ ဗဟုသုတဌာန</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            /* Very light gray background */
+        }
+
+        /* Custom styles for professional look */
+        .nav-link:hover {
+            color: #4f46e5;
+            background-color: #eef2ff;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+    <!-- Header & Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Site Title -->
+                <a href="#" class="text-2xl font-extrabold text-indigo-600 tracking-wider">
+                    EE Hub
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#home"
+                        class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-lg transition duration-150 font-medium">ပင်မစာမျက်နှာ</a>
+                    <a href="#laws"
+                        class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-lg transition duration-150 font-medium">လျှပ်စစ်ဥပဒေများ</a>
+                    <a href="#experience"
+                        class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-lg transition duration-150 font-medium">အတွေ့အကြုံ
+                        မျှဝေခြင်း</a>
+                    <a href="#contact"
+                        class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-lg transition duration-150 font-medium">ဆက်သွယ်ရန်</a>
+                </nav>
+
+                <!-- Mobile Menu Button (Hamburger Icon) -->
+                <button id="mobile-menu-button"
+                    class="md:hidden p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700">ပင်မစာမျက်နှာ</a>
+                <a href="#laws"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700">လျှပ်စစ်ဥပဒေများ</a>
+                <a href="#experience"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700">အတွေ့အကြုံ
+                    မျှဝေခြင်း</a>
+                <a href="#contact"
+                    class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700">ဆက်သွယ်ရန်</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+        <!-- Hero Section -->
+        <section id="home" class="text-center py-16 bg-white rounded-xl shadow-lg mb-10 border-t-4 border-indigo-600">
+            <h1 class="text-5xl font-extrabold text-gray-900 mb-4">
+                လျှပ်စစ်အင်ဂျင်နီယာ ဗဟုသုတများ စုစည်းရာ
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                လျှပ်စစ်ဥပဒေများ၊ နည်းပညာအသစ်များ၊ လုပ်ငန်းခွင်အတွေ့အကြုံများကို တစ်နေရာတည်းတွင် မျှဝေပေးလျက်ရှိပါသည်။
+            </p>
+            <a href="#experience"
+                class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-lg text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                အတွေ့အကြုံများ စတင်ဖတ်ရှုရန်
+            </a>
+        </section>
+
+        <!-- Content Grid Section -->
+        <section class="grid md:grid-cols-2 gap-8">
+
+            <!-- 1. Electrical Laws & Regulations Section -->
+            <div id="laws" class="bg-white p-6 md:p-8 rounded-xl shadow-xl border-l-4 border-red-500">
+                <h2 class="text-3xl font-bold text-red-600 mb-5 flex items-center">
+                    <!-- Icon for Laws (Inline SVG) -->
+                    <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18s-3.332.477-4.5 1.253">
+                        </path>
+                    </svg>
+                    လျှပ်စစ်ဥပဒေနှင့် စည်းမျဥ်းများ
+                </h2>
+                <div class="space-y-4">
+                    <!-- Law Item 1 -->
+                    <div class="border-b pb-3">
+                        <h3 class="text-xl font-semibold text-gray-900">လျှပ်စစ်ဓာတ်အား ဥပဒေ ၂၀၁၄</h3>
+                        <p class="text-gray-600 text-sm mt-1">
+                            လျှပ်စစ်ဓာတ်အား ထုတ်လုပ်ခြင်း၊ ပို့လွှတ်ခြင်းနှင့် ဖြန့်ဖြူးခြင်းဆိုင်ရာ အဓိကဥပဒေများ၏
+                            အနှစ်ချုပ်။
+                        </p>
+                        <a href="#"
+                            class="text-indigo-600 hover:text-indigo-800 font-medium text-sm mt-1 inline-block">ဆက်လက်ဖတ်ရှုရန်
+                            &rarr;</a>
+                    </div>
+                    <!-- Law Item 2 -->
+                    <div class="border-b pb-3">
+                        <h3 class="text-xl font-semibold text-gray-900">ဘေးအန္တရာယ်ကင်းရှင်းရေး စည်းကမ်းချက်များ</h3>
+                        <p class="text-gray-600 text-sm mt-1">
+                            လုပ်ငန်းခွင်နှင့် ပစ္စည်းကိရိယာများ တပ်ဆင်ရာတွင် လိုက်နာရမည့် ဘေးကင်းရေး နည်းလမ်းများ။
+                        </p>
+                        <a href="#"
+                            class="text-indigo-600 hover:text-indigo-800 font-medium text-sm mt-1 inline-block">ဆက်လက်ဖတ်ရှုရန်
+                            &rarr;</a>
+                    </div>
+                    <!-- Placeholder for more laws -->
+                    <p class="pt-2 text-gray-500 text-base">နောက်ထပ် ဥပဒေများ မကြာမီ တင်ပေးပါမည်။</p>
+                </div>
+            </div>
+
+            <!-- 2. Experience Sharing Section -->
+            <div id="experience" class="bg-white p-6 md:p-8 rounded-xl shadow-xl border-l-4 border-indigo-500">
+                <h2 class="text-3xl font-bold text-indigo-600 mb-5 flex items-center">
+                    <!-- Icon for Experience (Inline SVG) -->
+                    <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 13.255A23.51 23.51 0 0112 15c-3.138 0-6.19-.652-9-1.745M16 16v.01M16 12a4 4 0 100 8 4 4 0 000-8zM4 21v-1a4 4 0 014-4h4m-4 0v-1a4 4 0 00-4-4H3m9 16V4">
+                        </path>
+                    </svg>
+                    လုပ်ငန်းခွင် အတွေ့အကြုံများ
+                </h2>
+                <div class="space-y-4">
+                    <!-- Experience Item 1 -->
+                    <div class="border-b pb-3">
+                        <h3 class="text-xl font-semibold text-gray-900">၃၃ ကေဗွီ ဓာတ်အားခွဲရုံ တည်ဆောက်ခြင်း</h3>
+                        <p class="text-gray-600 text-sm mt-1">
+                            ဓာတ်အားခွဲရုံ စီမံကိန်းတစ်ခု အစမှအဆုံး ပြီးစီးသည်အထိ အဆင့်ဆင့် လေ့လာမှတ်သားဖွယ်များ။
+                        </p>
+                        <a href="#"
+                            class="text-red-600 hover:text-red-800 font-medium text-sm mt-1 inline-block">ဆက်လက်ဖတ်ရှုရန်
+                            &rarr;</a>
+                    </div>
+                    <!-- Experience Item 2 -->
+                    <div class="border-b pb-3">
+                        <h3 class="text-xl font-semibold text-gray-900">PLC Programming ၏ အခြေခံများ</h3>
+                        <p class="text-gray-600 text-sm mt-1">
+                            စက်မှုလုပ်ငန်းသုံး ထိန်းချုပ်စနစ် (Industrial Control System) များအတွက် PLC programming
+                            အခြေခံ။
+                        </p>
+                        <a href="#"
+                            class="text-red-600 hover:text-red-800 font-medium text-sm mt-1 inline-block">ဆက်လက်ဖတ်ရှုရန်
+                            &rarr;</a>
+                    </div>
+                    <!-- Placeholder for more experiences -->
+                    <p class="pt-2 text-gray-500 text-base">နောက်ထပ် အင်ဂျင်နီယာများ၏ အတွေ့အကြုံများအား
+                        ကြိုဆိုလျက်ရှိပါသည်။</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="mt-10 pt-10 border-t border-gray-200">
+            <h2 class="text-3xl font-bold text-gray-800 mb-5 text-center">ဆက်သွယ်ရန်</h2>
+            <div class="max-w-md mx-auto bg-white p-6 rounded-xl shadow-lg">
+                <!-- Simple Contact Form (Placeholder) -->
+                <form action="#" method="POST" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-600">အမည်</label>
+                        <input type="text" id="name" name="name" required
+                            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-600">မေးမြန်းလိုသည့်
+                            အကြောင်းအရာ</label>
+                        <textarea id="message" name="message" rows="4" required
+                            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-green-600 text-white font-semibold py-3 px-4 rounded-lg hover:bg-green-700 transition duration-300">
+                        စာပို့မည်
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 mt-10">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400 text-sm">
+                &copy; <span id="year"></span> လျှပ်စစ်အင်ဂျင်နီယာ ဗဟုသုတဌာန။ မူပိုင်ခွင့်များ ရယူပြီး။
+            </p>
+            <div class="mt-2 space-x-4">
+                <a href="#laws" class="text-gray-500 hover:text-white text-sm">ဥပဒေများ</a>
+                <span class="text-gray-600">|</span>
+                <a href="#experience" class="text-gray-500 hover:text-white text-sm">အတွေ့အကြုံများ</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Footer Year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Menu Toggle
+            const button = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            button.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            // 2. Set current year in footer
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // 3. Close mobile menu when a link is clicked
+            const navLinks = menu.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
